@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="bg-image"></div>
+  <header id="header" style="display: none;">
+    <nav>
+      <ul>
+        <li><a href="#" id="nav-login">Login</a></li>
+        <li><a href="#" id="nav-expense-tracker">Expense Tracker</a></li>
+        <li><a href="#" id="nav-history">User Details History</a></li>
+        <li><a href="#" id="nav-pie-chart">Pie Chart</a></li>
+        <li><button id="logout-btn">Logout</button></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="container">
+    <div id="login-page" class="page active">
+      <div id="welcome-message" class="welcome-animation">Welcome to Expense Tracker</div>
+      <div id="particles" class="particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+      </div>
+      <h1>Login</h1>
+      <form id="login-form">
+        <input type="email" id="login-email" placeholder="Email" required>
+        <input type="password" id="login-password" placeholder="Password" required>
+        <button type="submit">Login</button>
+      </form>
+      <p>Don't have an account? <a href="#" id="show-register">Register</a></p>
+    </div>
+    <div id="register-page" class="page">
+      <h1>Register</h1>
+      <form id="register-form">
+        <input type="text" id="register-username" placeholder="Username" required>
+        <input type="email" id="register-email" placeholder="Email" required>
+        <input type="password" id="register-password" placeholder="Password" required>
+        <button type="submit">Register</button>
+      </form>
+      <p>Already have an account? <a href="#" id="show-login">Login</a></p>
+    </div>
+    <div id="expense-tracker-page" class="page">
+      <h1>Add Expense</h1>
+      <div id="expense-form">
+        <input type="number" id="amount" placeholder="Amount" required>
+        <input type="text" id="category" placeholder="Category" required>
+        <input type="date" id="date">
+        <input type="text" id="description" placeholder="Description">
+        <button id="add-expense-btn">Add Expense</button>
+      </div>
+    </div>
+    <div id="history-page" class="page">
+      <h1>User Details History</h1>
+      <div id="expenses-list">
+        <ul id="expenses"></ul>
+      </div>
+    </div>
+    <div id="pie-chart-page" class="page">
+      <h1>Expense Pie Chart</h1>
+      <div id="chart-container">
+        <canvas id="expense-chart"></canvas>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
